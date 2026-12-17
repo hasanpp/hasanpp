@@ -4,7 +4,7 @@
 <tr>
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · hasanpp</sub></p>
-<h1>Hasan Pp</h1>
+<h1>Hasan P P</h1>
 <h2>Backend or systems engineer</h2>
 <p>I am a self-taught Full Stack Developer with a strong focus on Django and React.js. My journey into web development started with a deep passion for coding.</p>
 <p><strong>● Building and sharing work in public</strong></p>
